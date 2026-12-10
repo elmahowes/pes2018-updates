@@ -1,0 +1,10 @@
+
+{
+  "latest_version": "2.1.0",
+  "version_code": 210,
+  "apk_url": "https://github.com/elmahowes/pes2018-updates/releases/download/v2.1.0/ElmahwosTech-PES2018-2.1.0.apk",
+  "file_size": 126798468,
+  "sha256": "c355f75fa7f43c3987a04d52790e897546181dfb562baec4224f863090da8ce4",
+  "update_type": "optional",
+  "changelog": "- إعادة تصميم واجهة المشغل بهوية Elmahwos Tech الجديدة.\n- أيقونة تطبيق جديدة وشاشة بداية مطورة.\n- تحسينات على واجهة المستخدم وتجربة الاستخدام.\n- تغيير اسم خيار التعليق الصوتي الإسباني إلى العربية دون تغيير ملفات الصوت.\n- تحسينات عامة وإصلاحات."
+}
