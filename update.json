@@ -1,10 +1,9 @@
-
 {
-  "latest_version": "2.1.0",
-  "version_code": 210,
-  "apk_url": "https://github.com/elmahowes/pes2018-updates/releases/download/v2.1.0/ElmahwosTech-PES2018-2.1.0.apk",
-  "file_size": 126798468,
-  "sha256": "c355f75fa7f43c3987a04d52790e897546181dfb562baec4224f863090da8ce4",
+  "latest_version": "2.2.1",
+  "version_code": 221,
+  "apk_url": "https://github.com/elmahowes/pes2018-updates/releases/download/v2.2.1/ElmahwosTech-PES2018-2.2.1.apk",
+  "file_size": 127568694,
+  "sha256": "fa3bed65c93c619759e65925856469dba4e7cedc7d9e68eeeb0017fad7014f4d",
   "update_type": "optional",
-  "changelog": "- إعادة تصميم واجهة المشغل بهوية Elmahwos Tech الجديدة.\n- أيقونة تطبيق جديدة وشاشة بداية مطورة.\n- تحسينات على واجهة المستخدم وتجربة الاستخدام.\n- تغيير اسم خيار التعليق الصوتي الإسباني إلى العربية دون تغيير ملفات الصوت.\n- تحسينات عامة وإصلاحات."
+  "changelog": "- تحسين نظام التحديث التلقائي.\n- إضافة شريط تقدم التنزيل مع إمكانية الإلغاء.\n- تحسين التعامل مع أذونات التثبيت على Android 14.\n- تعزيز التحقق من سلامة ملفات APK والتوقيع الرقمي.\n- تحسين تنزيل التحديثات وإدارة الملفات المؤقتة.\n- دعم الترقية المباشرة من v2.1.0 وv2.2.0."
 }
